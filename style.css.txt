@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0fdf4;
+  color: #064e3b;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #16a34a;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 1rem;
+  text-decoration: none;
+}
+
+section {
+  padding: 2rem;
+}
+
+input[type="text"] {
+  padding: 0.5rem;
+  width: 200px;
+}

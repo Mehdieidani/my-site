@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>MyDeh Test Site</title>
+</head>
+<body>
+  <h1>سلام! سایت شما آماده است.</h1>
+  <p>این یک سایت تستی است که می‌توانید روی Netlify آپلود کنید.</p>
+</body>
+</html>

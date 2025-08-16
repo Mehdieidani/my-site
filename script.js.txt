@@ -1,0 +1,21 @@
+// فیلتر ساده مقالات
+const searchInput = document.getElementById('search');
+const articleList = document.getElementById('article-list');
+searchInput.addEventListener('input', function() {
+  const filter = searchInput.value.toLowerCase();
+  Array.from(articleList.children).forEach(li => {
+    li.style.display = li.textContent.toLowerCase().includes(filter) ? '' : 'none';
+  });
+});
+
+// مکان‌یابی ساده برای هواشناسی
+document.getElementById('locate').addEventListener('click', () => {
+  if (navigator.geolocation) {
+    navigator.geolocation.getCurrentPosition(position => {
+      document.getElementById('weather-info').textContent = 
+        `مکان شما: عرض ${position.coords.latitude}, طول ${position.coords.longitude}`;
+    });
+  } else {
+    document.getElementById('weather-info').textContent = "مرورگر شما از مکان‌یابی پشتیبانی نمی‌کند.";
+  }
+});
